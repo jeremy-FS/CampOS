@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusOS — The Trusted Digital Operating System for African Universities
 ### Hackathon MVP & Production Blueprint (Quai × Blip Buildathon)
 
@@ -201,3 +202,6 @@ npm run dev
 * **Quai Campus Wallet:** `http://localhost:3000/wallet`
 * **Student Status & QR Card:** `http://localhost:3000/verification/status`
 * **Admin Verification Queue:** `http://localhost:3000/admin/verifications`
+=======
+# CampOS
+>>>>>>> 7181cd47ff63ad572e96055cf9dda92e947b229f
